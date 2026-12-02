@@ -23,17 +23,22 @@ nav.querySelectorAll("a").forEach((link) => {
 document.getElementById("year").textContent =
   new Date().getFullYear();
 
-// Demo contact form
+// Contact form
 document.getElementById("contactForm").addEventListener(
   "submit",
   (event) => {
     event.preventDefault();
 
     const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
     const formNote = document.getElementById("formNote");
 
-    formNote.textContent =
-      `Thank you, ${name}! This is a demo form. ` +
-      "Your message has not been sent.";
+    if (!name || !email || !message) {
+      formNote.textContent = "Please fill out all fields.";
+      return;
+    }
+
+    document.getElementById("contactForm").reset();
   }
 );

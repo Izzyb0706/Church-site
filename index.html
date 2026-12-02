@@ -4,14 +4,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Church of the Nazarene</title>
+  <title> Waterford Church of the Nazarene</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="/images/logo.webp">
 </head>
 <body>
 
-  <!-- Navigation -->
   <header class="header">
-      <small style="font-weight: bold; color: rgb(205, 194, 194);">CHURCH OF THE NAZARENE <br> "And he went and lived in a city called Nazareth, so that what was spoken by the prophets might be fulfilled: He will be called a Nazarene." <br> Matthew 2:23 </small>
+    <small style="font-weight: bold; color: white;">
+      WATERFORD CHURCH OF THE NAZARENE <br>
+      <p>"And he went and lived in a city called Nazareth, so that what was spoken by the prophets might be fulfilled: He will be called a Nazarene." <br>
+      Matthew 2:23</p>
+    </small>
 
     <button class="menu-toggle" id="menuToggle"
       aria-label="Toggle navigation" aria-expanded="false">
@@ -19,12 +23,11 @@
     </button>
 
     <nav id="nav">
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-   
+      <a href="#about" style="color: rgb(221, 165, 174)">About</a>
+      <a href="#contact" style="color: rgb(221, 165, 174)">Contact</a>
+    </nav>
   </header>
 
-  <!-- Hero section -->
   <main>
     <section class="hero" id="home">
       <div class="hero-content">
@@ -35,34 +38,36 @@
           <em>A faith to grow.</em>
         </h1>
 
-        <p>
+        <p style="color: white">
           Discover hope, build meaningful friendships,
           and follow Jesus with a community that welcomes you.
         </p>
-
       </div>
     </section>
 
-    <!-- About -->
     <section class="section" id="about">
       <p class="eyebrow">WELCOME HOME</p>
       <h2>Growing in grace.<br>
         <em>Serving with love.</em>
       </h2>
 
-      <p style=" color: rgb(196, 178, 178)">
+      <p style="color: white">
         We believe church is more than a Sunday service.
         It's a community learning to love God, love our
         neighbors, and share the hope of Jesus.
       </p>
     </section>
 
-    <!-- Visit information -->
-    <section class="visit" id="visit">
+    <section class="visit" id="visit" style="background-color: cream;">
       <div>
         <p class="eyebrow">YOUR FIRST SUNDAY</p>
         <h2>Come just as you are.</h2>
         <p>Friendly faces, meaningful worship, and community.</p>
+       <br>
+        <strong>Board Members</strong> 
+        <Br> Riris Anderson: </Br>
+         Dan Kosy: <br>
+         Peter Anderson: </Br>
       </div>
 
       <div>
@@ -72,8 +77,17 @@
         <p>6-8PM</p>
       </div>
 
-      <iframe src="https://calendar.google.com/calendar/embed?src=5b4b727d85b1064b93b4b7897e71f5ff002539133b4263ab760a4b32d4cb8b9b%40group.calendar.google.com&ctz=America%2FNew_York" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-    <!-- Contact -->
+      <iframe
+        src="https://calendar.google.com/calendar/embed?src=5b4b727d85b1064b93b4b7897e71f5ff002539133b4263ab760a4b32d4cb8b9b%40group.calendar.google.com&ctz=America%2FNew_York"
+        style="border: 0"
+        width="800"
+        height="600"
+        frameborder="0"
+        scrolling="no"
+        title="Church Calendar">
+      </iframe>
+    </section>
+
     <section class="section contact" id="contact">
       <p class="eyebrow">GET IN TOUCH</p>
       <h2>We'd love to <em>hear from you.</em></h2>
@@ -83,30 +97,29 @@
         Send us a message.
       </p>
 
-      <form id="contactForm">
-        <label for="name">Your name</label>
-        <input id="name" name="name" required placeholder="Your name">
-
-        <label for="email">Email address</label>
-        <input id="email" name="email" type="email"
-          required placeholder="you@example.com">
-
-        <label for="message">Your message</label>
-        <textarea id="message" name="message"
-          required placeholder="How can we help?"></textarea>
-
-        <button type="submit" class="button">Send Message →</button>
-        <p id="formNote" role="status"></p>
-      </form>
+      <form 
+  action="https://formspree.io/f/mjywnlna"
+  method="POST"
+>
+  <label>
+    Your email:
+    <input  type="email" name="email">
+  </label>
+  <label>
+    Your message:
+    <textarea  name="message"></textarea>
+  </label>
+  <!-- your other form fields go here -->
+  <button type="submit">Send</button>
+</form>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
-    <h3>Church of the Nazarene</h3>
-    <p>Church of the Nazarene</p>
+    <h3>Waterford Church of the Nazarene</h3>
+    <p>Waterford Church of the Nazarene</p>
     <p>Growing in grace. Serving with love.</p>
-    <small>© <span id="year"></span> Church of the Nazarene</small>
+    <small>© <span id="year"></span> Waterford Church of the Nazarene</small>
   </footer>
 
   <script src="script.js"></script>
