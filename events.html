@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Events | Waterford Church of the Nazarene</title>
+    <link rel="icon" type="image/x-icon" href="/images/logo.webp">
+</head>
+<body style="background-color: rgb(218, 197, 200);">
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="church-heading">
+            <h1>Pictures of things we do</h1>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav">
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="events.html" aria-current="page">Events</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="events-gallery">
+            <p class="eyebrow">OUR CHURCH FAMILY</p>
+
+            <h2>Pictures of Our Church Community</h2>
+
+            <p class="gallery-intro">
+                Take a look at our church and the things we do together
+                as a community.
+            </p>
+
+            <div class="gallery">
+                <img
+                    src="/images/church.jpg"
+                    alt="Waterford Church of the Nazarene"
+                    loading="lazy">
+
+                <!-- Add more photos by copying the image element below. -->
+
+                <!--
+                <img
+                    src="/images/event2.jpg"
+                    alt="Church community event"
+                    loading="lazy">
+
+                <img
+                    src="/images/event3.jpg"
+                    alt="Church gathering"
+                    loading="lazy">
+                -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Waterford Church of the Nazarene</h3>
+        <p>Waterford Church of the Nazarene</p>
+        <p>Growing in grace. Serving with love.</p>
+
+        <small>
+            © <span id="year"></span> Waterford Church of the Nazarene
+        </small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

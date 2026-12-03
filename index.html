@@ -1,126 +1,187 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Waterford Church of the Nazarene</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/x-icon" href="/images/logo.webp">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waterford Church of the Nazarene</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="/images/logo.webp">
 </head>
 <body>
 
-  <header class="header">
-    <small style="font-weight: bold; color: white;">
-      WATERFORD CHURCH OF THE NAZARENE <br>
-      <p>"And he went and lived in a city called Nazareth, so that what was spoken by the prophets might be fulfilled: He will be called a Nazarene." <br>
-      Matthew 2:23</p>
-    </small>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="church-heading">
+            <small>
+                WATERFORD CHURCH OF THE NAZARENE
+            </small>
+            <p class="scripture">
+                "And he went and lived in a city called Nazareth, so that what
+                was spoken by the prophets might be fulfilled: He will be
+                called a Nazarene."
+                <br>
+                Matthew 2:23
+            </p>
+        </div>
 
-    <button class="menu-toggle" id="menuToggle"
-      aria-label="Toggle navigation" aria-expanded="false">
-      ☰
-    </button>
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav">
+            ☰
+        </button>
 
-    <nav id="nav">
-      <a href="#about" style="color: rgb(221, 165, 174)">About</a>
-      <a href="#contact" style="color: rgb(221, 165, 174)">Contact</a>
-    </nav>
-  </header>
+        <nav id="nav">
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="events.html">Events</a>
+        </nav>
+    </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">FAITH • COMMUNITY • SERVICE</p>
+    <main>
 
-        <h1>
-          A place to belong.<br>
-          <em>A faith to grow.</em>
-        </h1>
+        <!-- Welcome Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">FAITH • COMMUNITY • SERVICE</p>
 
-        <p style="color: white">
-          Discover hope, build meaningful friendships,
-          and follow Jesus with a community that welcomes you.
-        </p>
-      </div>
-    </section>
+                <h1>
+                    A place to belong.<br>
+                    <em>A faith to grow.</em>
+                </h1>
 
-    <section class="section" id="about">
-      <p class="eyebrow">WELCOME HOME</p>
-      <h2>Growing in grace.<br>
-        <em>Serving with love.</em>
-      </h2>
+                <p class="hero-description">
+                    Discover hope, build meaningful friendships,
+                    and follow Jesus with a community that welcomes you.
+                </p>
 
-      <p style="color: white">
-        We believe church is more than a Sunday service.
-        It's a community learning to love God, love our
-        neighbors, and share the hope of Jesus.
-      </p>
-    </section>
+            </div>
+        </section>
 
-    <section class="visit" id="visit" style="background-color: cream;">
-      <div>
-        <p class="eyebrow">YOUR FIRST SUNDAY</p>
-        <h2>Come just as you are.</h2>
-        <p>Friendly faces, meaningful worship, and community.</p>
-       <br>
-        <strong>Board Members</strong> 
-        <Br> Riris Anderson: </Br>
-         Dan Kosy: <br>
-         Peter Anderson: </Br>
-      </div>
+        <!-- About Section -->
+        <section class="section" id="about">
+            <p class="eyebrow">WELCOME HOME</p>
 
-      <div>
-        <strong>Sunday Worship</strong>
-        <p>11:00 AM</p>
-        <strong>2nd and 4th Thursday Bible Study</strong>
-        <p>6-8PM</p>
-      </div>
+            <h2>
+                Growing in grace.<br>
+                <em>Serving with love.</em>
+            </h2>
 
-      <iframe
-        src="https://calendar.google.com/calendar/embed?src=5b4b727d85b1064b93b4b7897e71f5ff002539133b4263ab760a4b32d4cb8b9b%40group.calendar.google.com&ctz=America%2FNew_York"
-        style="border: 0"
-        width="800"
-        height="600"
-        frameborder="0"
-        scrolling="no"
-        title="Church Calendar">
-      </iframe>
-    </section>
+            <p>
+                We believe church is more than a Sunday service.
+                It's a community learning to love God, love our
+                neighbors, and share the hope of Jesus.
+            </p>
+        </section>
 
-    <section class="section contact" id="contact">
-      <p class="eyebrow">GET IN TOUCH</p>
-      <h2>We'd love to <em>hear from you.</em></h2>
+        <!-- Visit Section -->
+        <section class="visit" id="visit">
 
-      <p style="color:white;">
-        Have a question or want to plan your first visit?
-        Send us a message.
-      </p>
+            <div class="visit-intro">
+                <p class="eyebrow">YOUR FIRST SUNDAY</p>
+                <h2>Come just as you are.</h2>
 
-      <form 
-  action="https://formspree.io/f/mjywnlna"
-  method="POST"
->
-  <label>
-    Your email:
-    <input  type="email" name="email">
-  </label>
-  <label>
-    Your message:
-    <textarea  name="message"></textarea>
-  </label>
-  <!-- your other form fields go here -->
-  <button type="submit">Send</button>
-</form>
-    </section>
-  </main>
+                <p>
+                    Friendly faces, meaningful worship, and community.
+                </p>
 
-  <footer>
-    <h3>Waterford Church of the Nazarene</h3>
-    <p>Waterford Church of the Nazarene</p>
-    <p>Growing in grace. Serving with love.</p>
-    <small>© <span id="year"></span> Waterford Church of the Nazarene</small>
-  </footer>
+                <div class="board-members">
+                    <h3>Board Members</h3>
+                    <p><strong>Dan Kosy:</strong> Trustee</p>
+                    <p><strong>Riris Anderson:</strong> Steward</p>
+                    <p><strong>Peter Anderson:</strong> NYI President</p>
+                </div>
+            </div>
 
-  <script src="script.js"></script>
+            <div class="service-times">
+                <h3>Service Times</h3>
+
+                <div class="service-item">
+                    <strong>Sunday Worship</strong>
+                    <p>11:00 AM</p>
+                </div>
+
+                <div class="service-item">
+                    <strong>2nd and 4th Thursday Bible Study</strong>
+                    <p>6:00–8:00 PM</p>
+                </div>
+            </div>
+
+            <div class="calendar-container">
+                <h3>Church Calendar</h3>
+
+                <iframe
+                    src="https://calendar.google.com/calendar/embed?src=5b4b727d85b1064b93b4b7897e71f5ff002539133b4263ab760a4b32d4cb8b9b%40group.calendar.google.com&ctz=America%2FNew_York"
+                    title="Waterford Church of the Nazarene Calendar"
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <p class="eyebrow">GET IN TOUCH</p>
+
+            <h2>
+                We'd love to <em>hear from you.</em>
+            </h2>
+
+            <p>
+                Have a question or want to plan your first visit?
+                Send us a message.
+            </p>
+
+            <form
+                id="contactForm"
+                action="https://formspree.io/f/mjywnlna"
+                method="POST">
+
+                <label for="name">Your name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="email">Your email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label for="message">Your message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="How can we help you?"
+                    required></textarea>
+
+                <button type="submit" class="submit-button">
+                    Send Message
+                </button>
+
+                <p id="formNote" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Waterford Church of the Nazarene</h3>
+        <p>Waterford Church of the Nazarene</p>
+        <p>Growing in grace. Serving with love.</p>
+
+        <small>
+            © <span id="year"></span> Waterford Church of the Nazarene
+        </small>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
